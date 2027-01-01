@@ -10,7 +10,7 @@ Cada persona los guarda en su propio repositorio privado.
 
 ## Fase 1: uso personal (en el repositorio privado)
 
-- [ ] Crear el repositorio privado
+- [x] Crear el repositorio privado
 - [ ] Definir entre 3 y 5 objetivos: porqué, cómo se mide y acción diaria o semanal
 - [ ] Programar el check-in diario (2 o 3 preguntas, un minuto)
 - [ ] Añadir la revisión semanal y mensual
